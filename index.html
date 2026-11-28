@@ -104,11 +104,17 @@ nav button.on{background:var(--un);color:#fff}
 .arow:hover{border-color:var(--un);background:#fff}
 .arow .id{font-weight:500;color:var(--navy);min-width:40px}
 .arow .tx{flex:1}
-.agrid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));margin-bottom:16px}
-.acard{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;color:var(--ink);transition:.15s}
+.agrid{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:16px}
+.acard{display:flex;flex-direction:column;justify-content:space-between;min-height:136px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;color:var(--ink);transition:.15s}
 .acard:hover{border-color:var(--un)}
 .acard.on{border:2px solid var(--un);padding:15px;background:#F5FBFE}
 .acard .n{font-size:17px;font-weight:700;color:var(--navy);letter-spacing:.3px}
+.acard-brand{display:flex;align-items:center;justify-content:center;height:72px;margin-bottom:10px}
+.agency-logo-frame{display:flex;align-items:center;justify-content:center;width:100%;height:72px}
+.agency-logo{display:block;width:auto;height:auto;max-width:100%;max-height:40px;object-fit:contain;object-position:center;transform:scale(var(--logo-scale,1))}
+.agency-filter-hint{margin:0 0 8px;color:var(--ink2);font-size:12px}
+.acard-meta{min-height:27px}
+.agency-empty{display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--ink3)}
 .acard .r{display:flex;gap:14px;margin:8px 0 10px;font-size:12px;color:var(--ink2)}
 .acard .r b{display:block;font-size:20px;font-weight:500;color:var(--ink)}
 .acard .pb{display:flex;gap:3px}
@@ -121,7 +127,6 @@ nav button.on{background:var(--un);color:#fff}
 .mx td button:hover{outline:2px solid var(--navy)}
 .mx td.nm{text-align:left;font-weight:500;padding-right:8px;white-space:nowrap}
 .mx tr.dim td{opacity:.3}
-.terr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
 .map{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;max-width:400px;margin:0 auto}
 .mt{aspect-ratio:1.7;border:0;border-radius:8px;padding:6px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;transition:.15s;font-size:11px;line-height:1.15}
 .mt b{font-size:16px;font-weight:500}
@@ -228,10 +233,9 @@ nav button.on{background:linear-gradient(105deg,var(--un),var(--un2));color:#fff
 .lin>button:hover{background:#F7F9FB}
 .lin .code{color:var(--un2)}
 .arow{border-radius:4px}
-.agrid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.agrid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .acard{border-radius:6px}
 .acard.on{border-width:1px;border-color:var(--un);padding:16px;background:#F5FBFE;box-shadow:inset 0 0 0 1px var(--un)}
-.terr{grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr)}
 .mapwrap{border-radius:6px;border-color:var(--line)}
 .mt{border-radius:3px}
 .dh{background:var(--navy)}
@@ -375,17 +379,20 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 .tabs{gap:0;border-bottom:1px solid var(--line)}
 .tabs button{padding:9px 14px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--ink2)}
 .tabs button.on{border-bottom-color:var(--un);background:transparent;color:var(--navy);font-weight:600}
-.phead{padding:15px 18px;border-radius:0;background:var(--navy)}
-.pbody{border:0;border-top:2px solid var(--un);border-radius:0;background:#fff}
+.phead{gap:12px;padding:10px 14px;border:1px solid var(--line);border-bottom:2px solid #D7EAF3;border-radius:6px 6px 0 0;background:#F3F8FB;color:var(--navy)}
+.phead .ring{width:48px;height:48px}
+.phead .s{margin-bottom:2px;color:var(--ink2);font-size:11px}
+.phead .t{color:var(--navy);font-size:15px;font-weight:600}
+.phead .t span{color:var(--ink2);font-size:13px;font-weight:400}
+.pbody{border:1px solid var(--line);border-top:0;border-radius:0 0 6px 6px;background:#fff}
 .lin>button{padding:13px 14px}
 .lacts{padding:0 14px 10px 56px}
 .arow{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
 .arow:hover{border-color:var(--line);background:#EAF5FA}
-.agrid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.agrid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .acard{border:0;border-top:2px solid var(--line);border-radius:0;background:transparent}
 .acard:hover,.acard.on{border-color:var(--un);background:#EAF5FA}
 .acard.on{border-width:0;border-top-width:2px;box-shadow:none}
-.terr{grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:18px}
 .mapwrap{border:1px solid var(--line);border-radius:3px;background:#fff}
 .mt{border-radius:2px}
 .map-content .sea,.map-content .ven{font-style:normal}
@@ -462,7 +469,6 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
   .map-content .mt b{font-size:14px}
   .map-content .mleg{left:6px;top:25px;width:122px;padding:6px 8px}
   .card{padding:15px 13px}
-  .terr{grid-template-columns:1fr}
   .lin>button{gap:8px;flex-wrap:wrap;padding:12px 8px}
   .lin .lt{min-width:calc(100% - 46px);order:3}
   .lin .code{min-width:30px}
@@ -476,7 +482,8 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 .hero{grid-template-columns:minmax(0,.88fr) minmax(320px,1.12fr);align-items:stretch;margin-bottom:0}
-.summary-left{grid-template-rows:auto minmax(0,1fr);align-content:stretch;gap:14px}
+.summary-left{grid-template-rows:auto auto minmax(0,1fr);align-content:stretch;gap:14px}
+.summary-context{margin:0;padding:12px 13px;border:1px solid var(--line);border-top:3px solid var(--un);border-radius:6px;background:#fff;color:#111;font-size:13px;line-height:1.55;text-align:justify}
 .hero .status-panel,.hero .coverage-panel{min-width:0;padding:20px;border:1px solid var(--line);border-top:3px solid var(--un);border-radius:8px;background:#fff;box-shadow:0 6px 20px rgba(19,48,77,.06)}
 .hero .status-panel h2,.hero .coverage-panel h2{margin-bottom:14px;padding:0;border:0;color:var(--navy);font-size:16px;letter-spacing:0;text-transform:none}
 .status-panel{display:flex;flex-direction:column}
@@ -490,7 +497,7 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 .status-copy .leg button{width:100%;margin-left:0;padding:6px 7px;border-radius:4px;font-size:12.5px}
 .status-copy .leg b{padding-left:6px}
 .summary-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.summary-metrics .tile{min-height:99px;padding:12px 13px;border:1px solid var(--line);border-top:2px solid #9CCFE2;border-radius:6px;background:#fff;text-align:left}
+.summary-metrics .tile{min-height:99px;padding:12px 13px;border:1px solid var(--line);border-top:3px solid var(--un);border-radius:6px;background:#fff;text-align:left}
 .summary-metrics .tile:hover{border-top-color:var(--un);background:#fff;box-shadow:0 5px 14px rgba(19,48,77,.08);transform:translateY(-2px)}
 .summary-metrics .tile .v{font-size:28px;font-weight:600;line-height:1.1}
 .summary-metrics .tile .l{margin-top:6px;color:var(--navy);font-size:11px;font-weight:600;letter-spacing:.25px}
@@ -516,18 +523,20 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 .filtered-results{margin-top:18px;padding:16px 18px;border:1px solid var(--line);border-radius:7px;background:#fff}
 .followup-panel{margin-top:20px;padding:18px 20px;border-top:3px solid var(--navy);border-radius:7px;background:#fff;box-shadow:0 5px 18px rgba(19,48,77,.05)}
 .followup-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
-.followup-heading h2{margin:0;color:var(--navy);font-size:17px;font-weight:600}
-.followup-count{display:flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:50%;background:var(--warnbg);color:#805600;font-size:15px;font-weight:700}
+.followup-heading h2{margin:0;padding:0;border:0;color:var(--navy);font-size:17px;font-weight:600}
+.followup-count{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:var(--warnbg);color:#805600;font-size:11px;font-weight:500;white-space:nowrap}
+.followup-count b{font-size:14px;font-weight:700}
 .followup-panel .todo{border-top:1px solid var(--line)}
-.followup-row{display:grid!important;grid-template-columns:52px minmax(0,1fr) minmax(145px,205px);align-items:center!important;gap:10px 14px!important;padding:12px 8px!important;border-bottom:1px solid var(--line)!important}
+.followup-row{display:grid!important;grid-template-columns:58px minmax(0,1fr) minmax(170px,230px);align-items:start!important;gap:10px 16px!important;padding:14px 10px!important;border-bottom:1px solid var(--line)!important}
 .followup-row:last-child{border-bottom:0!important}
 .followup-row:hover{background:#F1F8FC}
-.followup-row .id{min-width:0;color:var(--un2);font-size:12px}
-.followup-row .tx{min-width:0;color:var(--ink);font-size:13px;line-height:1.35}
-.followup-meta{display:flex;flex-wrap:wrap;gap:3px 14px;margin-top:5px;color:var(--ink2);font-size:11px}
+.followup-row .id{min-width:0;width:max-content;padding:4px 7px;border-radius:4px;background:#EAF5FA;color:var(--un2);font-size:12px;font-weight:600}
+.followup-row .tx{min-width:0;color:var(--ink);font-size:13px;line-height:1.4}
+.followup-meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:7px;color:var(--ink2);font-size:11px}
 .followup-meta b{margin-right:3px;color:var(--ink3);font-weight:500}
-.followup-flags{display:flex;flex-direction:column;gap:3px;color:#805600;font-size:11px;line-height:1.25}
-.followup-flags .urgent{color:#A34500;font-weight:600}
+.followup-flags{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px;color:#805600;font-size:10.5px;line-height:1.25}
+.followup-flags span{padding:5px 8px;border-radius:4px;background:#FFF7E5;color:#805600;font-weight:500}
+.followup-flags .urgent{background:#FFF0EA;color:#A34500;font-weight:600}
 @media(max-width:1050px){
   .status-panel .donutbox{gap:12px}
   .status-panel .donut{flex-basis:135px;width:135px;height:135px}
@@ -548,6 +557,7 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
   .status-caption{font-size:12px}
   .status-copy .leg button{gap:6px;padding:5px 4px;font-size:11.5px}
   .summary-metrics{grid-template-columns:1fr}
+  .summary-context{padding:11px 12px;font-size:12.5px}
   .summary-metrics .tile{display:grid;min-height:auto;grid-template-columns:54px minmax(0,1fr);align-items:center;column-gap:8px;padding:10px 12px}
   .summary-metrics .tile .v{grid-row:span 2}
   .summary-metrics .tile .l{margin-top:0}
@@ -557,7 +567,7 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
   #view .pals{grid-template-columns:1fr;gap:8px}
   #view .pcard{min-height:96px;padding:12px}
   .followup-panel{padding:15px 12px}
-  .followup-row{grid-template-columns:42px minmax(0,1fr)!important;gap:4px 8px!important;padding:11px 4px!important}
+  .followup-row{grid-template-columns:48px minmax(0,1fr)!important;align-items:start!important;gap:5px 8px!important;padding:12px 4px!important}
   .followup-row .tx{font-size:12.5px}
   .followup-meta{flex-direction:column;gap:2px}
   .followup-flags{grid-column:2;flex-direction:row;flex-wrap:wrap;gap:4px 9px;padding-bottom:3px}
@@ -577,14 +587,24 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 }
 .coverage-map .mapwrap{display:block}
 .coverage-map .map-stage{grid-column:auto;padding-bottom:0}
-.coverage-map .mleg{position:absolute;left:8px;right:auto;top:auto;bottom:4px;z-index:1;align-items:stretch;justify-content:flex-start;width:132px;margin:0;padding:8px 9px;border:1px solid #D8E0E2;border-radius:10px;background:#fff;box-shadow:none}
-.coverage-map .mlt{margin-bottom:6px;color:#60727B;font-size:10.5px;font-weight:500;line-height:1.2}
+.coverage-map .mleg{position:absolute;left:8px;right:auto;top:32px;bottom:auto;z-index:1;align-items:stretch;justify-content:flex-start;width:150px;margin:0;padding:8px 9px;border:1px solid #D8E0E2;border-radius:10px;background:#fff;box-shadow:none}
+.coverage-map .mlt{margin-bottom:6px;color:#60727B;font-size:11px;font-weight:500;line-height:1.2}
 .coverage-map .mlb{width:100%;height:6px;min-height:0;flex:0 0 6px;align-self:stretch;margin:0 0 3px;border-radius:3px;background:linear-gradient(90deg,#DCEEFA,#3D97D6)}
-.coverage-map .mln{flex-direction:row;justify-content:space-between;gap:0;margin:0;color:#60727B;font-size:10.5px}
+.coverage-map .mln{flex-direction:row;justify-content:space-between;gap:0;margin:0;color:#60727B;font-size:11px}
 @media(max-width:600px){
-  .coverage-map .mapwrap{display:flex;flex-direction:column}
-  .coverage-map .map-stage{order:0}
-  .coverage-map .mleg{position:static;order:1;width:164px;margin:4px 0 8px 8px;padding:7px 9px}
+  .coverage-map .mleg{top:32px}
+}
+.tile-static{cursor:default}
+.tile-static:hover{border-color:var(--line);background:#F7F9FB;box-shadow:none;transform:none}
+@media(max-width:760px){
+  .agrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .agency-logo{max-height:28px}
+}
+@media(max-width:480px){
+  .agrid{gap:10px}
+  .acard{min-height:128px;padding:12px}
+  .acard.on{padding:11px}
+  .acard-brand,.agency-logo-frame{height:64px}
 }
 </style>
 </head>
@@ -601,7 +621,6 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
     <button data-view="resumen"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Resumen</button>
     <button data-view="palancas"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></svg>Palancas y líneas</button>
     <button data-view="agencias"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c0-2.5 1.3-4.5 3-4.5s4 2 4 4.5"/></svg>Agencias</button>
-    <button data-view="territorio"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Territorio</button>
   </nav>
   <div class="side-foot">
     Sistema de las Naciones Unidas<br>
@@ -628,11 +647,22 @@ const AVANCE = {"No iniciada":0,"Planificada":25,"En ejecución":50,"Avanzada":7
 const MAPA = [["Uribia",3,0],["Manaure",2,1],["Maicao",3,1],["Dibulla",0,2],["Riohacha",1,2],["Albania",2,2],["Hatonuevo",2,3],["Barrancas",2,4],["Distracción",1,5],["Fonseca",2,5],["San Juan del Cesar",1,6],["El Molino",1,7],["Villanueva",2,7],["Urumita",1,8],["La Jagua del Pilar",2,8]];
 const MUNICIPIOS = MAPA.map(m=>m[0]);
 const REP = {con:{t:"Con avances reportados",c:"#009EDB",p:"p-con",s:"Con avances"},pendiente:{t:"Por revisar o sin reporte",c:"#E59400",p:"p-pen",s:"Por revisar"},aplazada:{t:"En revisión (2027)",c:"#A7B1BC",p:"p-apl",s:"En revisión 2027"}};
-const VIEWS = {resumen:["Resumen general","Panorama del PAT La Guajira"],palancas:["Palancas y líneas de trabajo","Estructura del POA: palanca → línea → acción"],agencias:["Agencias","Quién lidera y quién acompaña cada acción"],territorio:["Territorio","Cobertura de las acciones en los 15 municipios"]};
+const VIEWS = {resumen:["Resumen general","Panorama del PAT La Guajira"],palancas:["Palancas y líneas de trabajo","Estructura del POA: palanca → línea → acción"],agencias:["Agencias","Quién lidera y quién acompaña cada acción"]};
+const AGENCY_LOGOS = {
+  ACNUR:"agency-logos/acnur.svg",
+  FAO:"agency-logos/fao.svg",
+  OIM:"agency-logos/oim.png",
+  "ONU Derechos Humanos":"agency-logos/onu-dh.png",
+  OPS:"agency-logos/ops.png",
+  PMA:"agency-logos/pma.png",
+  PNUD:"agency-logos/pnud.svg",
+  UNICEF:"agency-logos/unicef.svg"
+};
+const AGENCY_LOGO_SCALE = {PMA:1.4,FAO:.93,OIM:1.35,"ONU Derechos Humanos":1.4,OPS:.86,PNUD:1.5,UNICEF:1.05};
 
 const SAMPLE = [{"ID": "1.1.1", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.1. Acompañamiento técnico territorial para la planeación en agua, saneamiento y seguridad alimentaria y nutricional, articulando el PDSAN, PDA y los planes municipales; e integrando acciones comunitarias en WASH, vigilancia epidemiológica, atención nutricional y adecuación de servicios de salud primarios.", "Acción": "Planes municipales de agua y SAN validados y alineados con PDA y PDSAN, con asistencia técnica de PNUD y FAO.", "AFP líder": "UNICEF", "Agencias aliadas": "OIM, PNUD, FAO", "Cobertura geográfica": "Riohacha, San Juan del Cesar, Maicao, Uribia", "Avances reportados": "Revisar", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.1.2", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.1. Acompañamiento técnico territorial para la planeación en agua, saneamiento y seguridad alimentaria y nutricional, articulando el PDSAN, PDA y los planes municipales; e integrando acciones comunitarias en WASH, vigilancia epidemiológica, atención nutricional y adecuación de servicios de salud primarios.", "Acción": "Asistencia técnica Plan Departamental de Aguas -PDA - para el apalancamiento de recursos en proyectos de acceso a agua y saneamienot básico.", "AFP líder": "UNICEF", "Agencias aliadas": "OIM", "Cobertura geográfica": "Por definir", "Avances reportados": "UNICEF: asistencia técnica Plan Departamental de Aguas -PDA - para el apalancamiento de recursos en proyectos de acceso a agua y saneamienot básico.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.1.3", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.1. Acompañamiento técnico territorial para la planeación en agua, saneamiento y seguridad alimentaria y nutricional, articulando el PDSAN, PDA y los planes municipales; e integrando acciones comunitarias en WASH, vigilancia epidemiológica, atención nutricional y adecuación de servicios de salud primarios.", "Acción": "Redes comunitarias formadas en el manejo simplificado de la desnutrición aguda, articulado con acciones en prácticas WASH y eliminación de la defecación al aire libre (SAHTOSO) y vigilancia en salud, con metodologías UNICEF–OPS.", "AFP líder": "UNICEF", "Agencias aliadas": "OIM, OPS", "Cobertura geográfica": "Riohacha, San Juan del Cesar, Maicao, Uribia", "Avances reportados": "UNICEF: en el mes de noviembre de 2025 iniciamos el modelo comunitario de salud y nutrición, a través del cual hay conformada una red de 27 agentes comuntarios realizando acciones en salud y nutrición con foco en tratamiento simplificado de la desnutrición aguda en el municipio de Uribia. En cuanto a la estrategia SAHTOSO, desde finales de 2025 se avanza en la eliminación de la DAL en 5 comunidades (487 personas) wayuu de Manaure  autoconstruyeron soluciones de saneamiento. \n\nOPS: acompañamiento técnico sin recursos hasta el mes de abril, llegarán recursos OCHA (Abril-Octubre), en especial en la primera y segunda semana de enero, primera semana de febrero y en presencia de eventos de salud pública.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.1.4", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.1. Acompañamiento técnico territorial para la planeación en agua, saneamiento y seguridad alimentaria y nutricional, articulando el PDSAN, PDA y los planes municipales; e integrando acciones comunitarias en WASH, vigilancia epidemiológica, atención nutricional y adecuación de servicios de salud primarios.", "Acción": "Puestos de salud priorizados con condiciones básicas funcionales, aportados por OIM y OPS/OMS, articulados con sistemas locales de vigilancia en salud ambiental fortalecidos (calidad del agua, vectores, residuos).", "AFP líder": "OIM/OPS", "Agencias aliadas": "OIM", "Cobertura geográfica": "Riohacha, San Juan del Cesar, Maicao, Uribia, Dibulla", "Avances reportados": "OPS: acompañamiento técnico sin recursos hasta el mes de abril, llegarán recursos OCHA (Abril-Octubre), en especial en la primera y segunda semana de enero, primera semana de febrero y en presencia de eventos de salud pública.\n\nOIM: fortaleció al centro de salud de Uribia (entrega de insumos WASH e infraestructura)", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.1.5", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.1. Acompañamiento técnico territorial para la planeación en agua, saneamiento y seguridad alimentaria y nutricional, articulando el PDSAN, PDA y los planes municipales; e integrando acciones comunitarias en WASH, vigilancia epidemiológica, atención nutricional y adecuación de servicios de salud primarios.", "Acción": "Fortalecimiento de capacidades y acompañamiento técnico permanente a comunidades priorizadas en rehabilitación de medios de vida esenciales para su seguridad alimentaria.", "AFP líder": "FAO", "Agencias aliadas": "OIM, UNICEF", "Cobertura geográfica": "Riohacha, San Juan del Cesar, Maicao, Uribia, Manaure", "Avances reportados": "FAO: apoyo semanal con equipo técnico en componente agricola, pecuario y educación nutricional.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.2.1", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.2. Mejorar el acceso al agua segura, hábitos de higiene, entornos saludables y permanencia escolar mediante acciones conjuntas WASH–PAE–Salud.", "Acción": "Instituciones educativas con acceso garantizado a agua segura y saneamiento mediante la vigilancia de la calidad del agua,  bajo estándares UNICEF–OPS/OMS con Programas de Alimentación Escolar que promuevan hábitos y estilos de vida saludables, prevención de enfermedades y estrategias para reducir el ausentismo escolar, bajo estándares UNICEF–OPS/OMS.", "AFP líder": "UNICEF", "Agencias aliadas": "OPS, PMA", "Cobertura geográfica": "Albania, Barrancas, Dibulla, Distracción, El Molino, Fonseca, Hatonuevo, La Jagua del Pilar, Maicao, Manaure, San Juan del Cesar, Urumita, Villanueva (13)", "Avances reportados": "OPS: no se cuenta con capacidad ni proyectos prespuestados para esta acción.\n\nUNICEF: se tienen acciones en 6 escuelas focalizadas, donde se han adelantado acciones conjuntas desde las áreas de WASH y Educación. Desde WASH se ha trabajado en la conformación de comités estudiantiles, mientras que desde Educación se han realizado entregas de bicicletas y la implementación de la estrategia Academia Búfalo, la cual permitirá el monitoreo del ausentismo y la permanencia de los estudiantes en las escuelas.\n\nPMA: fortalecimiento de capacidades en estilos de vida saludables en todos los actores involucrados enla implementación del Programa de Alimentación escolar en 234 sedes educativas de la ETC Maicao y La Guajira (capacitaciones en buenas practicas, nutrición).", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.3.1", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.3. Iniciativa conjunta para mejorar el acceso a agua y SAN mediante soluciones energéticas sostenibles, fortalecimiento institucional y recuperación de medios de vida priorizados por la Sentencia T-302.", "Acción": "Comunidades priorizadas con sistemas de energía renovable operando para extracción o tratamiento básico de agua.", "AFP líder": "OIM", "Agencias aliadas": "OIM, PNUD", "Cobertura geográfica": "Albania, Barrancas, Dibulla, Distracción, El Molino, Fonseca, Hatonuevo, La Jagua del Pilar, Maicao, Manaure, San Juan del Cesar, Urumita, Villanueva, Uribia, Manaure (15)", "Avances reportados": "OIM: fortalecimiento al centro de salud de Uribia con la bomba de agua para el abastecimiento con energia renovable.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.3.2", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.3. Iniciativa conjunta para mejorar el acceso a agua y SAN mediante soluciones energéticas sostenibles, fortalecimiento institucional y recuperación de medios de vida priorizados por la Sentencia T-302.", "Acción": "Asistencia técnica permanente a la Comisión T-302, liderada por PNUD, con entregables claros.", "AFP líder": "PNUD", "Agencias aliadas": "", "Cobertura geográfica": "", "Avances reportados": "Revisar", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.3.3", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.3. Iniciativa conjunta para mejorar el acceso a agua y SAN mediante soluciones energéticas sostenibles, fortalecimiento institucional y recuperación de medios de vida priorizados por la Sentencia T-302.", "Acción": "Puestos de salud con suministro energético estable para operaciones básicas (OIM + PNUD).Productores locales con medios de vida rehabilitados, mediante insumos ganaderos, brigadas y acompañamiento FAO.", "AFP líder": "FAO", "Agencias aliadas": "", "Cobertura geográfica": "", "Avances reportados": "FAO: brigadas sanitarias para rehabilitacion de medios de vida pecuarios. Salud animal, desparatización y vitaminización en Uribia, Maicao, Manaure y Riohacha, se proyecta una brigada para finales de Abril.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "1.3.4", "Palanca": "Palanca 1. Apoyo en la planeación, inversión y manejo sostenible del agua, saneamiento básico y Seguridad Alimentaria y Nutricional (SAN) para contribuir en la garantía progresiva del Derecho a la Alimentación Adecuada (DAA) y la participación de las comunidades.", "Línea de trabajo": "1.3. Iniciativa conjunta para mejorar el acceso a agua y SAN mediante soluciones energéticas sostenibles, fortalecimiento institucional y recuperación de medios de vida priorizados por la Sentencia T-302.", "Acción": "Capacidades comunitarias para gestión de agua y energía fortalecidas con metodologías –FAO–PNUD.", "AFP líder": "FAO", "Agencias aliadas": "", "Cobertura geográfica": "", "Avances reportados": "FAO: capacitación en manejo eficiente del Agua a comunidades acompañadas, se termina el proyecto.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "2.1.1", "Palanca": "Palanca 2. Apoyo para fortalecer las capacidades institucionales en la consolidación de los acuerdos de paz, la gestión del riesgo y adaptación a la variabilidad climática.", "Línea de trabajo": "2.1. Intervención articulada para fortalecer capacidades alrededor de las políticas públicas de gestión del riesgo y violencia armada y multiamenaza, con enfoque de derechos humanos y niñez, y garantizar la participación comunitaria.", "Acción": "Política pública departamental de gestión del riesgo y violencia armada actualizada e implementada con enfoque de DDHH y niñez.", "AFP líder": "FAO", "Agencias aliadas": "OIM, OPS", "Cobertura geográfica": "Riohacha, Maicao, Uribia, San Juan del Cesar", "Avances reportados": "OPS: apoyo en la formulación e implementación del Plan de Respuesta Multiamenaza de Salud, apoyo en la actualización de planes de contingencia departamentales.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "2.1.2", "Palanca": "Palanca 2. Apoyo para fortalecer las capacidades institucionales en la consolidación de los acuerdos de paz, la gestión del riesgo y adaptación a la variabilidad climática.", "Línea de trabajo": "2.1. Intervención articulada para fortalecer capacidades alrededor de las políticas públicas de gestión del riesgo y violencia armada y multiamenaza, con enfoque de derechos humanos y niñez, y garantizar la participación comunitaria.", "Acción": "Entidades de Gobierno con capacidades fortalecidas para brindar respuesta a población afectada por violencia, desastres e implementación de acciones anticipatorias.", "AFP líder": "PMA", "Agencias aliadas": "UNICEF, FAO, OIM, OPS, ACNUR", "Cobertura geográfica": "Riohacha, Maicao, Uribia, San Juan del Cesar", "Avances reportados": "UNICEF: se ha venido fortaleciendo la articulación con el Consejo Departamental de Gestión del Riesgo de Desastres para avanzar en una agenda territorial de gestión del riesgo y multiamenaza con enfoque sensible a la niñez, mediante un modelo de asistencia técnica. En este marco, se prioriza el desarrollo de capacidades institucionales, comunitarias y escolares a través de redes comunitarias, planes de preparación y respuesta, así como acciones anticipatorias orientadas a mejorar las capacidades territoriales frente a emergencias y afectaciones asociadas al cambio climático, promoviendo una respuesta más resiliente, articulada y centrada en la protección integral de niñas, niños y adolescentes.\n\nFAO: capacitación a Gobernación y funcionarios de Alcaldías en sanidad animal , producción de agricola en contextos de escasez de agua, en transformación y conservación de alimentos ante escasez de agua. Se esta terminando el proyecto.\n\nOIM: proyecto en Riohacha con la UNGRD asistencia técnica.\n\nOPS: apoyo en la formulación e implementación del Plan de Respuesta Multiamenaza de Salud, apoyo en la actualización de planes de contingencia departamentales.\n\nACNUR: fortalecimiento mediante asistencia técnica a las personerías de a cinco municipios priorizados en temas relacionados con la política integral de atención a víctimas (atención de emergencias, asistencia humanitaria, planes de contingencia y planes de retorno).  Asimismo, se ha brindado apoyo con personal contratado y acompañamiento a jornadas extramurales. La Defensoria del Pueblo regional La Guajira con personal contratado para las delegas de  movilidad humana + étnica + niñez, misiones de monitoreo de protección para el análisis de contexto y la incidencia institucional. Fortalecimiento al equipo de acción inmediata en la implementación del RUUVS en el departamento de La Guajira. Adicionalmente, se brinda acompañamiento a la Gobernacion de la Guajira + alcaldías de Maicao y Uribia para los planes contingencia para la gestión de emergencias.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "2.2.1", "Palanca": "Palanca 2. Apoyo para fortalecer las capacidades institucionales en la consolidación de los acuerdos de paz, la gestión del riesgo y adaptación a la variabilidad climática.", "Línea de trabajo": "2.2. Intervención para anticipar afectaciones climáticas y fortalecer la planificación adaptativa territorial, articulando protocolos y actualización de instrumentos.", "Acción": "Protocolo interagencial de acción anticipatoria ante eventos por desastres de origen natural y variabilidad climática.", "AFP líder": "PNUD/FAO", "Agencias aliadas": "PMA, ACNUR", "Cobertura geográfica": "Albania, Barrancas, Dibulla, Distracción, El Molino, Fonseca, Hatonuevo, La Jagua del Pilar, Maicao, Manaure, San Juan del Cesar, Urumita, Villanueva, Uribia, Manaure (15)", "Avances reportados": "FAO: se trabajó a nivel nacional, aplica a nivel departamental.\n\nPNUD: implementó durante 2025 la metodología RAPIDA como insumo de análisis interganecial para fortalecer las capacidades interagenciales ante posibles crisis de variabilidad climática", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "2.2.2", "Palanca": "Palanca 2. Apoyo para fortalecer las capacidades institucionales en la consolidación de los acuerdos de paz, la gestión del riesgo y adaptación a la variabilidad climática.", "Línea de trabajo": "2.2. Intervención para anticipar afectaciones climáticas y fortalecer la planificación adaptativa territorial, articulando protocolos y actualización de instrumentos.", "Acción": "Instrumentos actualizados para escenarios climáticos en contextos agrícolas", "AFP líder": "PNUD/FAO", "Agencias aliadas": "PMA, ACNUR", "Cobertura geográfica": "Albania, Barrancas, Dibulla, Distracción, El Molino, Fonseca, Hatonuevo, La Jagua del Pilar, Maicao, Manaure, San Juan del Cesar, Urumita, Villanueva, Uribia, Manaure (15)", "Avances reportados": "FAO: se actualiza en campo según información recogida en cada comunidad. Se definen especies viables para siembra.\n\nPNUD: implementó durante 2025 la metodología RAPIDA como insumo de análisis interganecial para fortalecer las capacidades interagenciales ante posibles crisis de variabilidad climática.", "Estado": "", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "3.1.1", "Palanca": "Palanca 3. Impulsar el fortalecimiento de un sistema de protección social que contribuya al cierre de brechas de exclusión social y la pobreza en las comunidades indígenas, afrodescendientes, campesinas, migrantes y refugiadas.", "Línea de trabajo": "3.1. Fortalecer la convivencia escolar como eje de protección.", "Acción": "Sujeta a revisión, podría programarse para 2027", "AFP líder": "PNUD/PMA/ACNUR/OIM", "Agencias aliadas": "", "Cobertura geográfica": "", "Avances reportados": "Sujeta a revisión, podría programarse para 2027", "Estado": "En revisión (2027)", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "3.2.1", "Palanca": "Palanca 3. Impulsar el fortalecimiento de un sistema de protección social que contribuya al cierre de brechas de exclusión social y la pobreza en las comunidades indígenas, afrodescendientes, campesinas, migrantes y refugiadas.", "Línea de trabajo": "3.2. Brindar acompañamiento técnico a las autoridades locales en el fortalecimiento y consolidación de sistemas de información de clasificación socioeconómica.", "Acción": "Sujeta a revisión, podría programarse para 2027", "AFP líder": "", "Agencias aliadas": "", "Cobertura geográfica": "", "Avances reportados": "", "Estado": "En revisión (2027)", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}, {"ID": "3.3.1", "Palanca": "Palanca 3. Impulsar el fortalecimiento de un sistema de protección social que contribuya al cierre de brechas de exclusión social y la pobreza en las comunidades indígenas, afrodescendientes, campesinas, migrantes y refugiadas.", "Línea de trabajo": "3.3. Desarrollar estrategias de cuidados e inclusión de comunidades de acogida.", "Acción": "Sujeta a revisión, podría programarse para 2027", "AFP líder": "", "Agencias aliadas": "", "Cobertura geográfica": "", "Avances reportados": "", "Estado": "En revisión (2027)", "Tipo de acción": "", "Fecha de cierre": "", "Evidencia": "", "Fecha de reporte": ""}];
 
-let DATA=[], S={view:"resumen",pal:"",lin:"",ag:"",mun:"",rep:"",q:""}, OPEN=new Set(), CUR=null, LIST=[];
+let DATA=[], S={view:"resumen",pal:"",palTab:"",lin:"",ag:[],mun:"",rep:"",q:""}, OPEN=new Set(), CUR=null, LIST=[];
 const $=id=>document.getElementById(id);
 const toTop=()=>{document.querySelector(".wrap").scrollTo(0,0);window.scrollTo(0,0);};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -680,7 +710,7 @@ function parseCSV(text){
 
 function F(except){
   const q=norm(S.q);
-  return DATA.filter(d=>(except==="pal"||!S.pal||d.palNum===S.pal)&&(except==="lin"||!S.lin||d.linCod===S.lin)&&(except==="ag"||!S.ag||d.agencias.includes(S.ag))
+  return DATA.filter(d=>(except==="pal"||!S.pal||d.palNum===S.pal)&&(except==="lin"||!S.lin||d.linCod===S.lin)&&(except==="ag"||!S.ag.length||d.agencias.some(a=>S.ag.includes(a)))
     &&(except==="mun"||!S.mun||d.munis.includes(S.mun))&&(except==="rep"||!S.rep||d.rep===S.rep)&&(!q||d.search.includes(q)));
 }
 
@@ -765,30 +795,31 @@ function vResumen(){
       <span class="followup-flags">${why.map(w=>`<span class="${w==="Sin avances reportados"||w==="Atrasada"?"urgent":""}">${esc(w)}</span>`).join("")}</span></button>`;
   }).join("");
   const palCards=Object.keys(pals).sort().map(p=>{const it=pals[p],complete=it.filter(d=>d.rep==="con").length;
-    return `<button class="pcard" data-f="pal" data-v="${p}" data-go="palancas">${ring(complete/it.length*100)}<div><div class="num">PALANCA ${p}</div><div class="t">${esc(PAL_CORTO[p]||"")}</div><div class="s">${new Set(it.map(d=>d.linCod)).size} líneas · ${it.length} acciones · ${complete} con avances reportados</div></div></button>`;}).join("");
+    return `<button class="pcard" data-pal-select="${p}" data-go="palancas">${ring(complete/it.length*100)}<div><div class="num">PALANCA ${p}:</div><div class="t">${esc(PAL_CORTO[p]||"")}</div><div class="s">${new Set(it.map(d=>d.linCod)).size} líneas · ${it.length} acciones · ${complete} con avances reportados</div></div></button>`;}).join("");
   return `<div class="g hero"><div class="g summary-left">
+    <p class="summary-context">El Plan de Acción Territorial (PAT) es la hoja de ruta de las Agencias, Fondos y Programas de las Naciones Unidas en La Guajira, de acuerdo con el Marco de Cooperación 2024-2027. Su objetivo es aterrizar las prioridades estratégicas en acciones concretas, medibles y transformadoras, en articulación con las autoridades locales, las comunidades, la sociedad civil, la cooperación internacional y el sector privado.</p>
     <div class="g mini summary-metrics">
       <button class="tile" data-go="palancas"><div class="v">${new Set(D.map(d=>d.linCod)).size}</div><div><div class="l">Líneas de trabajo</div><div class="s">en ${Object.keys(pals).length} palancas</div></div></button>
       <button class="tile" data-go="agencias"><div class="v">${new Set(D.flatMap(d=>d.agencias)).size}</div><div><div class="l">Agencias</div><div class="s">líderes y aliadas</div></div></button>
-      <button class="tile" data-go="territorio"><div class="v">${new Set(D.flatMap(d=>d.munis)).size}<span style="font-size:14px;color:var(--ink3)"> / 15</span></div><div><div class="l">Municipios</div><div class="s">con al menos una acción</div></div></button>
+      <div class="tile tile-static"><div class="v">${new Set(D.flatMap(d=>d.munis)).size}<span style="font-size:14px;color:var(--ink3)"> / 15</span></div><div><div class="l">Municipios</div><div class="s">con al menos una acción</div></div></div>
     </div>
     <section class="card status-panel"><h2>Estado de reporte</h2><div class="donutbox">${donut}<div class="status-copy">
       <div class="big">${cnt("con")}<small> de ${n} acciones</small></div><div class="status-caption">tienen avances reportados por las agencias</div>
       <div class="leg">${segs.map(([k,c])=>`<button data-f="rep" data-v="${k}" data-toggleval="1" class="${S.rep===k?"sel":""}" aria-pressed="${S.rep===k}"><span class="dot" style="background:${REP[k].c}"></span>${REP[k].t}<b>${c}</b></button>`).join("")}</div></div></div></section>
     </div>
-    <section class="card coverage-panel"><h2>Mapa de cobertura municipal</h2><div class="coverage-map">${mapa(F("mun"),"territorio")}</div></section></div>
+    <section class="card coverage-panel"><h2>Mapa de cobertura municipal</h2><div class="coverage-map">${mapa(F("mun"))}</div></section></div>
   <section class="palancas-summary"><div class="summary-section-heading"><h2>Avance por palanca</h2><span>Acciones con avances reportados</span></div><div class="g pals">${palCards}</div></section>
   ${S.rep||S.q?`<section class="filtered-results"><div class="section-heading"><h2>${S.rep?esc(REP[S.rep].t):"Resultados de la búsqueda"}</h2><span>${D.length} acciones</span></div><div class="list">${D.sort(byId).map(arow).join("")||`<div class="empty">Ninguna acción coincide.</div>`}</div></section>`:""}
-  <section class="card followup-panel"><div class="followup-heading"><h2>Requieren seguimiento</h2><span class="followup-count">${todo.length}</span></div><div class="todo">${followup||`<div class="empty">No hay acciones pendientes de seguimiento con estos filtros.</div>`}</div></section>`;
+  <section class="card followup-panel"><div class="followup-heading"><h2>Requieren seguimiento</h2><span class="followup-count"><b>${todo.length}</b><span>acciones</span></span></div><div class="todo">${followup||`<div class="empty">No hay acciones pendientes de seguimiento con estos filtros.</div>`}</div></section>`;
 }
 
 function vPalancas(){
   const D=F("pal"),all=sortEs([...new Set(DATA.map(d=>d.palNum))]);
-  const cur=S.pal||all[0];
-  const tabs=`<div class="tabs">${all.map(p=>`<button data-f="pal" data-v="${p}" class="${cur===p?"on":""}">PALANCA ${p} ${esc(PAL_CORTO[p]||"")}</button>`).join("")}</div>`;
+  const cur=S.pal||S.palTab||all[0];
+  const tabs=`<div class="tabs">${all.map(p=>`<button data-pal-select="${p}" class="${cur===p?"on":""}">PALANCA ${p}: ${esc(PAL_CORTO[p]||"")}</button>`).join("")}</div>`;
   const pals=groupBy(D.filter(d=>d.palNum===cur),"palNum");
   const body=Object.keys(pals).sort().map(p=>{const it=pals[p],lines=groupBy(it,"linCod"),c=it.filter(d=>d.rep==="con").length;
-    return `<div class="pblock"><div class="phead">${ring(c/it.length*100,58,"#7FD3F5").replace('fill="#13304D"','fill="#fff"').replace('stroke="#E8EDF2"','stroke="rgba(255,255,255,.15)"')}<div><div class="s">PALANCA ${p} · ${it.length} acciones</div><div class="t">${esc(PAL_CORTO[p]||it[0].palTexto)}</div></div></div>
+    return `<div class="pblock"><div class="phead">${ring(c/it.length*100,48,"#009EDB")}<div><div class="s">Avance reportado</div><div class="t">${c} <span>de ${it.length} acciones</span></div></div></div>
     <div class="pbody">${Object.keys(lines).sort((a,b)=>a.localeCompare(b,"es",{numeric:true})).map(l=>{const li=lines[l].sort(byId),open=OPEN.has(l)||S.lin===l||!!S.q;
       return `<div class="lin ${open?"open":""}"><button data-toggle="${esc(l)}"><span class="code">${esc(l)}</span><span class="lt">${esc(li[0].linTexto)}</span>${segbar(li)}<span style="font-size:12px;color:var(--ink3);white-space:nowrap">${li.length} acc.</span><span class="chev">›</span></button>
       <div class="lacts">${li.map(arow).join("")}</div></div>`;}).join("")}</div></div>`;}).join("");
@@ -796,48 +827,39 @@ function vPalancas(){
 }
 
 function vAgencias(){
-  const D=F("ag"),ags=sortEs([...new Set(D.flatMap(d=>d.agencias))]),pals=sortEs([...new Set(DATA.map(d=>d.palNum))]);
-  const cards=ags.map(a=>{const L=D.filter(d=>d.lider.includes(a)),A=D.filter(d=>!d.lider.includes(a)&&d.aliadas.includes(a));
-    return `<button class="acard ${S.ag===a?"on":""}" data-f="ag" data-v="${esc(a)}" data-toggleval="1"><div class="n">${esc(a)}</div>
-      <div style="height:12px"></div>
-      <div class="pb">${pals.map(p=>{const x=[...L,...A].filter(d=>d.palNum===p).length;return `<span style="background:${x?(L.some(d=>d.palNum===p)?"#0077B3":"#7FD3F5"):"#EEF1F4"}" title="Palanca ${p}: ${x} acciones"></span>`;}).join("")}</div>
-      <div class="pl">${pals.map(p=>`<span>P${p}</span>`).join("")}</div></button>`;}).join("");
+  const orderAg=names=>{const sorted=sortEs(names);return sorted.includes("PMA")?["PMA",...sorted.filter(a=>a!=="PMA")]:sorted;};
+  const D=F("ag"),ags=orderAg([...new Set([...D.flatMap(d=>d.agencias),"ONU Derechos Humanos"])]),pals=sortEs([...new Set(DATA.map(d=>d.palNum))]);
+  const cards=ags.map(a=>{const L=D.filter(d=>d.lider.includes(a)),A=D.filter(d=>!d.lider.includes(a)&&d.aliadas.includes(a)),count=L.length+A.length;
+    const logo=AGENCY_LOGOS[a];
+    const aria=count?`${a}: ${count} acciones registradas`:`${a}: sin acciones registradas`;
+    const selected=S.ag.includes(a);
+    return `<button class="acard ${selected?"on":""}" aria-label="${esc(aria)}" aria-pressed="${selected}" data-f="ag" data-v="${esc(a)}" data-toggleval="1"><div class="acard-brand"><span class="agency-logo-frame"><img class="agency-logo" style="--logo-scale:${AGENCY_LOGO_SCALE[a]||1}" src="${logo}" alt=""></span></div>
+      ${count?`<div class="acard-meta"><div class="pb">${pals.map(p=>{const x=[...L,...A].filter(d=>d.palNum===p).length;return `<span style="background:${x?(L.some(d=>d.palNum===p)?"#0077B3":"#7FD3F5"):"#EEF1F4"}" title="Palanca ${p}: ${x} acciones"></span>`;}).join("")}</div>
+      <div class="pl">${pals.map(p=>`<span>P${p}</span>`).join("")}</div></div>`:`<div class="acard-meta agency-empty">Sin acciones registradas</div>`}</button>`;}).join("");
   const lines=sortEs([...new Set(D.map(d=>d.linCod))]).sort((a,b)=>a.localeCompare(b,"es",{numeric:true}));
-  const allAg=sortEs([...new Set(DATA.flatMap(d=>d.agencias))]);
-  const mx=`<table class="mx"><tr><th></th>${lines.map(l=>`<th>${esc(l)}</th>`).join("")}</tr>${allAg.map(a=>`<tr class="${S.ag&&S.ag!==a?"dim":""}"><td class="nm">${esc(a)}</td>${lines.map(l=>{const it=D.filter(d=>d.linCod===l);
+  const allAg=orderAg([...new Set([...DATA.flatMap(d=>d.agencias),"ONU Derechos Humanos"])]);
+  const mx=`<table class="mx"><tr><th></th>${lines.map(l=>`<th>${esc(l)}</th>`).join("")}</tr>${allAg.map(a=>`<tr class="${S.ag.length&&!S.ag.includes(a)?"dim":""}"><td class="nm">${esc(a)}</td>${lines.map(l=>{const it=D.filter(d=>d.linCod===l);
       const L=it.filter(d=>d.lider.includes(a)).length,A=it.filter(d=>!d.lider.includes(a)&&d.aliadas.includes(a)).length;
       if(!L&&!A)return `<td style="background:#F5F7FA"></td>`;
       return `<td style="background:${L?"#0077B3":"#CCEBF8"};color:${L?"#fff":"#0B3550"}"><button data-f2="${esc(a)}|${esc(l)}" title="${esc(a)} en ${esc(l)}: lidera ${L}, acompaña ${A}">${[L?`L${L}`:"",A?`A${A}`:""].filter(Boolean).join(" ")}</button></td>`;}).join("")}</tr>`).join("")}</table>`;
-  const sel=S.ag?F().sort(byId):[];
-  return `<div class="g agrid">${cards}</div>
+  const sel=S.ag.length?F().sort(byId):[];
+  return `<p class="agency-filter-hint">Selecciona una o varias agencias para filtrar.</p><div class="g agrid">${cards}</div>
     <div class="card" style="margin-bottom:16px"><h2>Matriz agencia × línea de trabajo</h2><p style="font-size:12px;color:var(--ink3);margin:-6px 0 10px">L = lidera · A = acompaña. Toque una celda para ver esas acciones.</p><div style="overflow-x:auto">${mx}</div></div>
-    ${S.ag?`<div class="card"><h2>Acciones de ${esc(S.ag)}</h2><div class="list">${sel.map(arow).join("")||`<div class="empty">Sin acciones.</div>`}</div></div>`:""}`;
+    ${S.ag.length?`<div class="card"><h2>Acciones de ${esc(S.ag.join(", "))}</h2><div class="list">${sel.map(arow).join("")||`<div class="empty">Sin acciones.</div>`}</div></div>`:""}`;
 }
-
-function vTerritorio(){
-  const D=F("mun"),cnt=Object.fromEntries(MUNICIPIOS.map(m=>[m,D.filter(d=>d.munis.includes(m)).length]));
-  const sinCob=D.filter(d=>!d.munis.length&&d.rep!=="aplazada");
-  const sel=S.mun?F().sort(byId):[];
-  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5);
-  return `<div class="g terr"><div class="card"><h2>Acciones por municipio</h2>${mapa(D)}</div>
-    <div class="card">${S.mun?`<h2>${esc(S.mun)} · ${sel.length} acciones</h2><div class="list">${sel.map(arow).join("")||`<div class="empty">Sin acciones en este municipio.</div>`}</div>`
-      :`<h2>Municipios con más acciones</h2><div class="list">${top.map(([m,c])=>`<button class="arow" data-f="mun" data-v="${esc(m)}"><span class="tx"><b style="font-weight:500">${esc(m)}</b></span><span class="meta">${c} acciones</span></button>`).join("")}</div>
-      <p style="font-size:12px;color:var(--ink3);margin:10px 0 0">Toque un municipio en el esquema para ver sus acciones.</p>`}
-      ${sinCob.length?`<h2 style="margin-top:20px">Sin cobertura definida</h2><div class="list">${sinCob.sort(byId).map(arow).join("")}</div>`:""}</div></div>`;
-}
-
 
 function chips(){
-  const lab={pal:v=>`Palanca ${v}`,lin:v=>`Línea ${v}`,ag:v=>v,mun:v=>v,rep:v=>REP[v].t,q:v=>`“${v}”`};
-  const act=Object.keys(lab).filter(k=>S[k]);
-  $("chips").innerHTML=act.map(k=>`<button class="chip" data-clear="${k}">${esc(lab[k](S[k]))}<i>×</i></button>`).join("")+(act.length>1?`<button class="chip clear" data-clear="all">Limpiar todo</button>`:"");
+  const lab={pal:v=>`Palanca ${v}`,lin:v=>`Línea ${v}`,mun:v=>v,rep:v=>REP[v].t,q:v=>`“${v}”`};
+  const act=Object.keys(lab).filter(k=>S[k]).map(k=>`<button class="chip" data-clear="${k}">${esc(lab[k](S[k]))}<i>×</i></button>`);
+  act.push(...S.ag.map(a=>`<button class="chip" data-clear-ag="${esc(a)}">${esc(a)}<i>×</i></button>`));
+  $("chips").innerHTML=act.join("")+(act.length>1?`<button class="chip clear" data-clear="all">Limpiar todo</button>`:"");
 }
 
 function render(){
   document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.view===S.view));
   $("vtitle").textContent=VIEWS[S.view][0];$("vsub").textContent=VIEWS[S.view][1];
   chips();
-  const fn={resumen:vResumen,palancas:vPalancas,agencias:vAgencias,territorio:vTerritorio}[S.view];
+  const fn={resumen:vResumen,palancas:vPalancas,agencias:vAgencias}[S.view];
   $("view").innerHTML=`<div class="view">${fn()}</div>`;
 }
 
@@ -867,15 +889,17 @@ function openDrawer(id){
 const closeDrawer=()=>{document.body.classList.remove("dr");CUR=null;};
 
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-view],[data-f],[data-f2],[data-go],[data-open],[data-close],[data-clear],[data-toggle],[data-nav]");if(!t)return;
+  const t=e.target.closest("[data-view],[data-f],[data-f2],[data-go],[data-open],[data-close],[data-clear],[data-clear-ag],[data-toggle],[data-nav],[data-pal-select]");if(!t)return;
   if(t.dataset.nav){const i=LIST.indexOf(CUR)+ +t.dataset.nav;if(LIST[i])openDrawer(LIST[i]);return;}
   if(t.dataset.open){openDrawer(t.dataset.open);return;}
   if(t.dataset.close)closeDrawer();
   if(t.dataset.toggle){const l=t.dataset.toggle;OPEN.has(l)?OPEN.delete(l):OPEN.add(l);t.parentElement.classList.toggle("open");return;}
-  if(t.dataset.clear){if(t.dataset.clear==="all"){Object.assign(S,{pal:"",lin:"",ag:"",mun:"",rep:"",q:""});$("q").value="";}else{S[t.dataset.clear]="";if(t.dataset.clear==="q")$("q").value="";}render();return;}
+  if(t.dataset.clearAg!==undefined){S.ag=S.ag.filter(a=>a!==t.dataset.clearAg);render();return;}
+  if(t.dataset.clear){if(t.dataset.clear==="all"){Object.assign(S,{pal:"",lin:"",ag:[],mun:"",rep:"",q:""});$("q").value="";}else{S[t.dataset.clear]="";if(t.dataset.clear==="q")$("q").value="";}render();return;}
   if(t.dataset.view){S.view=t.dataset.view;render();toTop();return;}
-  if(t.dataset.f2){const [a,l]=t.dataset.f2.split("|");S.ag=a;S.lin=l;render();return;}
-  if(t.dataset.f!==undefined){const k=t.dataset.f,v=t.dataset.v;S[k]=(t.dataset.toggleval&&S[k]===v)?"":v;}
+  if(t.dataset.palSelect!==undefined){S.pal="";S.palTab=t.dataset.palSelect;if(t.dataset.go){S.view=t.dataset.go;toTop();}render();return;}
+  if(t.dataset.f2){const [a,l]=t.dataset.f2.split("|");S.ag=[a];S.lin=l;render();return;}
+  if(t.dataset.f!==undefined){const k=t.dataset.f,v=t.dataset.v;if(k==="ag"){const selected=new Set(S.ag);if(t.dataset.toggleval&&selected.has(v))selected.delete(v);else selected.add(v);S.ag=[...selected];}else{S[k]=(t.dataset.toggleval&&S[k]===v)?"":v;}}
   if(t.dataset.go){S.view=t.dataset.go;toTop();}
   render();
 });
