@@ -131,7 +131,7 @@ nav button.on{background:var(--un);color:#fff}
 .geomap{width:100%;display:block}
 .geomap path{cursor:pointer;transition:filter .15s}.geomap path:hover{filter:brightness(.93)}.geomap path.on{stroke:#13304D;stroke-width:3;stroke-dasharray:none}
 .gl{text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round;font-family:"Roboto Condensed",Arial,sans-serif}
-.gl.n{font-size:16px;font-weight:700;fill:#1F2933}.gl.m{font-size:10.5px;font-weight:700;fill:#1F2933}.gl.z{font-size:9.5px;fill:#52606D;stroke-width:2px}
+.gl.n{font-size:14px;font-weight:700;fill:#1F2933}.gl.m{font-size:10px;font-weight:700;fill:#1F2933}.gl.z{font-size:9.5px;fill:#52606D;stroke-width:2px}
 .gl.s{font-size:8px;font-weight:500;fill:#1F2933;stroke-width:2.5px}
 .sea,.ven{position:absolute;font-size:11px;font-style:italic;color:#52606D}.sea{left:14px;top:10px}.ven{right:14px;bottom:10px}
 .mleg{position:absolute;left:12px;top:30px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;width:150px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
@@ -385,7 +385,7 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 .acard{border:0;border-top:2px solid var(--line);border-radius:0;background:transparent}
 .acard:hover,.acard.on{border-color:var(--un);background:#EAF5FA}
 .acard.on{border-width:0;border-top-width:2px;box-shadow:none}
-.terr{gap:18px}
+.terr{grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:18px}
 .mapwrap{border:1px solid var(--line);border-radius:3px;background:#fff}
 .mt{border-radius:2px}
 .map-content .sea,.map-content .ven{font-style:normal}
@@ -475,11 +475,12 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
-.hero{grid-template-columns:minmax(0,1.06fr) minmax(320px,.94fr);align-items:stretch;margin-bottom:0}
-.summary-left{align-content:start;gap:14px}
+.hero{grid-template-columns:minmax(0,.88fr) minmax(320px,1.12fr);align-items:stretch;margin-bottom:0}
+.summary-left{grid-template-rows:auto minmax(0,1fr);align-content:stretch;gap:14px}
 .hero .status-panel,.hero .coverage-panel{min-width:0;padding:20px;border:1px solid var(--line);border-top:3px solid var(--un);border-radius:8px;background:#fff;box-shadow:0 6px 20px rgba(19,48,77,.06)}
 .hero .status-panel h2,.hero .coverage-panel h2{margin-bottom:14px;padding:0;border:0;color:var(--navy);font-size:16px;letter-spacing:0;text-transform:none}
-.status-panel .donutbox{gap:20px;flex-wrap:nowrap}
+.status-panel{display:flex;flex-direction:column}
+.status-panel .donutbox{flex:1;align-items:center;gap:20px;flex-wrap:nowrap}
 .status-panel .donut{flex:0 0 156px;width:156px;height:156px}
 .status-copy{min-width:0;flex:1}
 .status-copy .big{color:var(--navy);font-size:42px;font-weight:600;white-space:nowrap}
@@ -531,7 +532,7 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
   .status-panel .donutbox{gap:12px}
   .status-panel .donut{flex-basis:135px;width:135px;height:135px}
   .status-copy .big{font-size:36px}
-  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
 }
 @media(max-width:900px){
   .hero{grid-template-columns:1fr}
@@ -563,16 +564,27 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 }
 .logos{min-height:0;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none}
 .lg img{filter:brightness(0) invert(1)}
-.mapwrap{display:grid;grid-template-columns:minmax(135px,24%) minmax(0,1fr)}
+.mapwrap{display:grid;grid-template-columns:minmax(102px,18%) minmax(0,1fr)}
 .map-stage{position:relative;grid-column:2;min-width:0}
 .mapwrap .mleg{position:static;grid-column:1;grid-row:1;display:flex;width:auto;flex-direction:column;align-items:flex-start;justify-content:center;align-self:stretch;margin:0;padding:16px;border:0;border-right:1px solid var(--line);border-radius:0;background:#F7F9FB;box-shadow:none}
 .mapwrap .mlt{margin-bottom:10px;font-size:12px;line-height:1.3}
 .mapwrap .mlb{width:10px;height:auto;min-height:100px;flex:1;align-self:center;margin:0 0 8px;border-radius:5px;background:linear-gradient(180deg,#3D97D6,#DCEEFA)}
 .mapwrap .mln{flex-direction:column;gap:5px;margin:0;font-size:11.5px}
 @media(max-width:600px){
-  .mapwrap{grid-template-columns:minmax(100px,28%) minmax(0,1fr)}
+  .mapwrap{grid-template-columns:minmax(76px,24%) minmax(0,1fr)}
   .mapwrap .mleg{left:auto;top:auto;width:auto;padding:10px 8px}
   .mapwrap .mlt{font-size:10.5px}
+}
+.coverage-map .mapwrap{display:block}
+.coverage-map .map-stage{grid-column:auto;padding-bottom:0}
+.coverage-map .mleg{position:absolute;left:8px;right:auto;top:auto;bottom:4px;z-index:1;align-items:stretch;justify-content:flex-start;width:132px;margin:0;padding:8px 9px;border:1px solid #D8E0E2;border-radius:10px;background:#fff;box-shadow:none}
+.coverage-map .mlt{margin-bottom:6px;color:#60727B;font-size:10.5px;font-weight:500;line-height:1.2}
+.coverage-map .mlb{width:100%;height:6px;min-height:0;flex:0 0 6px;align-self:stretch;margin:0 0 3px;border-radius:3px;background:linear-gradient(90deg,#DCEEFA,#3D97D6)}
+.coverage-map .mln{flex-direction:row;justify-content:space-between;gap:0;margin:0;color:#60727B;font-size:10.5px}
+@media(max-width:600px){
+  .coverage-map .mapwrap{display:flex;flex-direction:column}
+  .coverage-map .map-stage{order:0}
+  .coverage-map .mleg{position:static;order:1;width:164px;margin:4px 0 8px 8px;padding:7px 9px}
 }
 </style>
 </head>
@@ -611,7 +623,7 @@ nav button.on{background:var(--un);color:#fff;box-shadow:inset 3px 0 #BFE9F8}
 
 <script>
 const CONFIG = { CSV_URL: "", GEOJSON_URL: "", FECHA_CORTE: "2026-11-30" };
-const PAL_CORTO = {"1":"Agua, saneamiento y SAN","2":"Paz, gestión del riesgo y clima","3":"Protección social"};
+const PAL_CORTO = {"1":"Agua, Saneamiento y SAN","2":"Paz, Gestión del Riesgo y Clima","3":"Protección Social"};
 const AVANCE = {"No iniciada":0,"Planificada":25,"En ejecución":50,"Avanzada":75,"Completada":100};
 const MAPA = [["Uribia",3,0],["Manaure",2,1],["Maicao",3,1],["Dibulla",0,2],["Riohacha",1,2],["Albania",2,2],["Hatonuevo",2,3],["Barrancas",2,4],["Distracción",1,5],["Fonseca",2,5],["San Juan del Cesar",1,6],["El Molino",1,7],["Villanueva",2,7],["Urumita",1,8],["La Jagua del Pilar",2,8]];
 const MUNICIPIOS = MAPA.map(m=>m[0]);
@@ -713,13 +725,13 @@ function geoSvg(cnt,mx,go){
   const placed=[],hit=(r)=>placed.some(q=>r.x0<q.x1&&r.x1>q.x0&&r.y0<q.y1&&r.y1>q.y0);
   let labels="";
   [...info].sort((a,b)=>b.area-a.area).forEach(i0=>{let i=i0;
-    const big=i.area>=1500&&i.v>0, fsN=big?16:0, fsM=big?10.5:8;
-    const w=Math.max(i.name.length*fsM*.56,big?fsN*.7*String(i.v).length:0)+4, h=big?fsN+fsM+4:fsM+3;
+    const big=i.area>=1500&&i.v>0, fsN=big?14:0, fsM=big?10:8;
+    const w=Math.max(i.name.length*fsM*.56,big?fsN*.7*String(i.v).length:0)+4, h=big?fsN+fsM+10:fsM+3;
     const tries=[];for(const dy of [0,-6,6,-12,12,-18,18,-24,24])for(const dx of [0,-14,14,-24,24,-34,34])tries.push([dx,dy]);
     for(const [dx,dy] of tries){
       const top=i.cy+dy-h/2, r={x0:i.cx+dx-w/2,x1:i.cx+dx+w/2,y0:top,y1:top+h};
       if(hit(r))continue; placed.push(r); i={...i,cx:i.cx+dx};
-      labels+=big?`<text x="${i.cx.toFixed(1)}" y="${(top+fsN-2).toFixed(1)}" class="gl n">${i.v}</text><text x="${i.cx.toFixed(1)}" y="${(top+fsN+fsM).toFixed(1)}" class="gl m">${esc(i.name)}</text>`
+      labels+=big?`<text x="${i.cx.toFixed(1)}" y="${(top+fsN-2).toFixed(1)}" class="gl n">${i.v}</text><text x="${i.cx.toFixed(1)}" y="${(top+fsN+fsM+5).toFixed(1)}" class="gl m">${esc(i.name)}</text>`
         :`<text x="${i.cx.toFixed(1)}" y="${(top+fsM).toFixed(1)}" class="gl s">${esc(i.name)}</text>`;
       break;
     }
@@ -753,7 +765,7 @@ function vResumen(){
       <span class="followup-flags">${why.map(w=>`<span class="${w==="Sin avances reportados"||w==="Atrasada"?"urgent":""}">${esc(w)}</span>`).join("")}</span></button>`;
   }).join("");
   const palCards=Object.keys(pals).sort().map(p=>{const it=pals[p],complete=it.filter(d=>d.rep==="con").length;
-    return `<button class="pcard" data-f="pal" data-v="${p}" data-go="palancas">${ring(complete/it.length*100)}<div><div class="num">Palanca ${p}</div><div class="t">${esc(PAL_CORTO[p]||"")}</div><div class="s">${new Set(it.map(d=>d.linCod)).size} líneas · ${it.length} acciones · ${complete} con avances reportados</div></div></button>`;}).join("");
+    return `<button class="pcard" data-f="pal" data-v="${p}" data-go="palancas">${ring(complete/it.length*100)}<div><div class="num">PALANCA ${p}</div><div class="t">${esc(PAL_CORTO[p]||"")}</div><div class="s">${new Set(it.map(d=>d.linCod)).size} líneas · ${it.length} acciones · ${complete} con avances reportados</div></div></button>`;}).join("");
   return `<div class="g hero"><div class="g summary-left">
     <div class="g mini summary-metrics">
       <button class="tile" data-go="palancas"><div class="v">${new Set(D.map(d=>d.linCod)).size}</div><div><div class="l">Líneas de trabajo</div><div class="s">en ${Object.keys(pals).length} palancas</div></div></button>
@@ -773,10 +785,10 @@ function vResumen(){
 function vPalancas(){
   const D=F("pal"),all=sortEs([...new Set(DATA.map(d=>d.palNum))]);
   const cur=S.pal||all[0];
-  const tabs=`<div class="tabs">${all.map(p=>`<button data-f="pal" data-v="${p}" class="${cur===p?"on":""}">Palanca ${p} · ${esc(PAL_CORTO[p]||"")}</button>`).join("")}</div>`;
+  const tabs=`<div class="tabs">${all.map(p=>`<button data-f="pal" data-v="${p}" class="${cur===p?"on":""}">PALANCA ${p} ${esc(PAL_CORTO[p]||"")}</button>`).join("")}</div>`;
   const pals=groupBy(D.filter(d=>d.palNum===cur),"palNum");
   const body=Object.keys(pals).sort().map(p=>{const it=pals[p],lines=groupBy(it,"linCod"),c=it.filter(d=>d.rep==="con").length;
-    return `<div class="pblock"><div class="phead">${ring(c/it.length*100,58,"#7FD3F5").replace('fill="#13304D"','fill="#fff"').replace('stroke="#E8EDF2"','stroke="rgba(255,255,255,.15)"')}<div><div class="s">PALANCA ${p} · ${it.length} acciones</div><div class="t">${esc(it[0].palTexto)}</div></div></div>
+    return `<div class="pblock"><div class="phead">${ring(c/it.length*100,58,"#7FD3F5").replace('fill="#13304D"','fill="#fff"').replace('stroke="#E8EDF2"','stroke="rgba(255,255,255,.15)"')}<div><div class="s">PALANCA ${p} · ${it.length} acciones</div><div class="t">${esc(PAL_CORTO[p]||it[0].palTexto)}</div></div></div>
     <div class="pbody">${Object.keys(lines).sort((a,b)=>a.localeCompare(b,"es",{numeric:true})).map(l=>{const li=lines[l].sort(byId),open=OPEN.has(l)||S.lin===l||!!S.q;
       return `<div class="lin ${open?"open":""}"><button data-toggle="${esc(l)}"><span class="code">${esc(l)}</span><span class="lt">${esc(li[0].linTexto)}</span>${segbar(li)}<span style="font-size:12px;color:var(--ink3);white-space:nowrap">${li.length} acc.</span><span class="chev">›</span></button>
       <div class="lacts">${li.map(arow).join("")}</div></div>`;}).join("")}</div></div>`;}).join("");
